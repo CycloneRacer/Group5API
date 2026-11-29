@@ -9,11 +9,11 @@ public class Group5APIContext(DbContextOptions<Group5APIContext> options) : DbCo
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
         base.OnModelCreating(modelBuilder);
-        modelBuilder.Entity<TeamMember>().HasData(
-            new TeamMember { Id = 1, Name = "Kyle Rosa", Email = "rosake@mail.uc.edu", Major = "Cybersecurity", Year = "Senior" },
-            new TeamMember { Id = 2, Name = "Marley Chilenski", Email = "chilenme@mail.uc.edu", Major = "Software Application Development", Year = "Junior" },
-            new TeamMember { Id = 3, Name = "Claire Battelle", Email = "battelci@mail.uc.edu", Major = "Software Application Development", Year = "Sophomore" },
-            new TeamMember { Id = 4, Name = "Deshyah Anderson", Email = "ander3dy@mail.uc.edu", Major = "Software Application Development", Year = "Junior" }
+           modelBuilder.Entity<Hobbies>().HasData(
+    new Hobbies { Id = 1, Name = "Marley", Description = "Placeholder", Category = "Placeholder", IsIndoor = true },
+    new Hobbies { Id = 2, Name = "Claire", Description = "Placeholder", Category = "Placeholder", IsIndoor = true },
+    new Hobbies { Id = 3, Name = "Kyle", Description = "Placeholder", Category = "Placeholder", IsIndoor = true },
+    new Hobbies { Id = 4, Name = "Deshyah", Description = "Placeholder", Category = "Placeholder", IsIndoor = true }
         );
 
     }
