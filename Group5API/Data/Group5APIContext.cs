@@ -18,10 +18,10 @@ public class Group5APIContext(DbContextOptions<Group5APIContext> options) : DbCo
         );
       
            modelBuilder.Entity<Hobbies>().HasData(
-    new Hobbies { Id = 1, Name = "Kyle Rosa", Description = "Placeholder", Category = "Placeholder", IsIndoor = true },
-    new Hobbies { Id = 2, Name = "Marley Chilenski", Description = "Placeholder", Category = "Placeholder", IsIndoor = true },
-    new Hobbies { Id = 3, Name = "Claire Battelle", Description = "Placeholder", Category = "Placeholder", IsIndoor = true },
-    new Hobbies { Id = 4, Name = "Deshyah Anderson", Description = "Placeholder", Category = "Placeholder", IsIndoor = true }
+    new Hobbies { Id = 1, Name = "Kyle Rosa", Hobby = "Singing", Category = "Performing Arts", Description = "Performing in UC's acapella group"},
+    new Hobbies { Id = 2, Name = "Marley Chilenski", Hobby = "Working Out", Category = "Physical", Description = "Weight lifting, cardio, and Pilates"},
+    new Hobbies { Id = 3, Name = "Claire Battelle", Hobby = "Reading", Category = "Intellectual", Description = "Reading books"},
+    new Hobbies { Id = 4, Name = "Deshyah Anderson", Hobby = "Dancing", Category = "Physical",Description = "Performing steps to music"}
         );
 
     }
