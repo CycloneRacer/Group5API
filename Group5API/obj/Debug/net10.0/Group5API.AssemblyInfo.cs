@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Group5API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+adbaab66260ceb6d94e310769e31c3badc110221")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c6291b23071e5069d4ec13537761ab7debcb4f50")]
 [assembly: System.Reflection.AssemblyProductAttribute("Group5API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Group5API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
