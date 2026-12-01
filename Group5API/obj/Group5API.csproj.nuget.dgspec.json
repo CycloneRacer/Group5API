@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\chilenme\\Downloads\\Group5API\\Group5API\\Group5API.csproj": {}
+    "C:\\Users\\cyclo\\source\\repos\\Group5API\\Group5API\\Group5API.csproj": {}
   },
   "projects": {
-    "C:\\Users\\chilenme\\Downloads\\Group5API\\Group5API\\Group5API.csproj": {
+    "C:\\Users\\cyclo\\source\\repos\\Group5API\\Group5API\\Group5API.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\chilenme\\Downloads\\Group5API\\Group5API\\Group5API.csproj",
+        "projectUniqueName": "C:\\Users\\cyclo\\source\\repos\\Group5API\\Group5API\\Group5API.csproj",
         "projectName": "Group5API",
-        "projectPath": "C:\\Users\\chilenme\\Downloads\\Group5API\\Group5API\\Group5API.csproj",
-        "packagesPath": "C:\\Users\\chilenme\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\chilenme\\Downloads\\Group5API\\Group5API\\obj\\",
+        "projectPath": "C:\\Users\\cyclo\\source\\repos\\Group5API\\Group5API\\Group5API.csproj",
+        "packagesPath": "C:\\Users\\cyclo\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\cyclo\\source\\repos\\Group5API\\Group5API\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\chilenme\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\cyclo\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -46,7 +46,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.300"
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
         "net10.0": {
@@ -109,7 +109,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.302/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,10.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",
