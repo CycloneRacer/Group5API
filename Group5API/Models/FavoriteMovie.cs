@@ -17,5 +17,17 @@ namespace Group5API.Models
         public int ReleaseYear { get; set; }
 
         public double Rating { get; set; } //(movie rating 1.0 - 10.0)
+
+        public FavoriteMovie() { }
+
+        public FavoriteMovie(int id, string title, string director, string genre, int releaseYear, double rating)
+        {
+            Id = id;
+            Title = title;
+            Director = director;
+            Genre = genre;
+            ReleaseYear = releaseYear;
+            Rating = rating;
+        }
     }
 }
