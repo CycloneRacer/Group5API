@@ -4,7 +4,7 @@ using Microsoft.EntityFrameworkCore;
 public class Group5APIContext(DbContextOptions<Group5APIContext> options) : DbContext(options)
 {
     public DbSet<Group5API.Models.TeamMember> TeamMember { get; set; } = default!;
-    public DbSet<Group5API.Models.Hobbies> TeamMember { get; set; } = default!;
+    public DbSet<Group5API.Models.Hobbies> Hobbies { get; set; } = default!;
     public DbSet<Group5API.Models.Snacks> Snacks { get; set; } = default!;
     public DbSet<Group5API.Models.FavoriteMovie> FavoriteMovie { get; set; } = default!;
 
