@@ -4,6 +4,8 @@ using Microsoft.EntityFrameworkCore;
 public class Group5APIContext(DbContextOptions<Group5APIContext> options) : DbContext(options)
 {
     public DbSet<Group5API.Models.TeamMember> TeamMember { get; set; } = default!;
+    public DbSet<Group5API.Models.Hobbies> TeamMember { get; set; } = default!;
+    public DbSet<Group5API.Models.Snacks> Snacks { get; set; } = default!;
     public DbSet<Group5API.Models.FavoriteMovie> FavoriteMovie { get; set; } = default!;
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
@@ -23,6 +25,13 @@ public class Group5APIContext(DbContextOptions<Group5APIContext> options) : DbCo
     new Hobbies { Id = 3, Name = "Claire Battelle", Hobby = "Reading", Category = "Intellectual", Description = "Reading books"},
     new Hobbies { Id = 4, Name = "Deshyah Anderson", Hobby = "Dancing", Category = "Physical",Description = "Performing steps to music"}
         );
+
+        modelBuilder.Entity<Snacks>().HasData(
+            new Snacks { ID = 1, firstName = "Claire", lastName = "Battelle", favSnack = "Ritz"},
+            new Snacks { ID = 2, firstName = "Marley", lastName = "Chilenski", favSnack = "Goldfish"},
+            new Snacks { ID = 3, firstName = "Kyle", lastName = "Rosa", favSnack = "Goldfish"},
+            new Snacks { ID = 4, firstName = "Deshyah", lastName = "Anderson", favSnack = "Oreos"}
+            );
 
         modelBuilder.Entity<FavoriteMovie>().HasData(
                 new FavoriteMovie { Id = 1, Title = "Coraline", Director = "Henry Selick", Genre = "Animation", ReleaseYear = 2009, Rating = 7.8 },
