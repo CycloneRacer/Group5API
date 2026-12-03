@@ -18,7 +18,8 @@ namespace Group5API.Controllers
 
         // READ: GET api/FavoriteMovies, api/FavoriteMovies/0, or api/FavoriteMovies/2
         // Returns the first 5 rows if id is null or 0; otherwise returns the matching movie.
-        [HttpGet("{id?}")]
+        [HttpGet]
+        [HttpGet("{id}")]
         public async Task<IActionResult> GetFavoriteMovies(int? id)
         {
             if (id == null || id == 0)
