@@ -15,9 +15,21 @@ public class TeamMembersController : ControllerBase
     //Need To Replace Below Functions. 11/19/2026 - KJR
 
     [HttpGet]
-    public IActionResult GetTeamMembers()
+    public async Task<ActionResult<IEnumerable<TeamMember>>> GetTeamMembers(int? id)
     {
-        return Ok(_context.TeamMember.ToList());
+        if (id == null || id == 0)
+        {
+            return await _context.TeamMember.Take(5).ToListAsync();
+        }
+
+        var teammember = await _context.TeamMember.FindAsync(id);
+
+        if (teammember == null)
+        {
+            return NotFound();
+        }
+
+        return Ok(teammember);
     }
 
     [HttpPost]

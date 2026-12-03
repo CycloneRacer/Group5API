@@ -27,10 +27,10 @@ public class Group5APIContext(DbContextOptions<Group5APIContext> options) : DbCo
         );
 
         modelBuilder.Entity<Snacks>().HasData(
-            new Snacks { ID = 1, firstName = "Claire", lastName = "Battelle", favSnack = "Ritz"},
-            new Snacks { ID = 2, firstName = "Marley", lastName = "Chilenski", favSnack = "Goldfish"},
-            new Snacks { ID = 3, firstName = "Kyle", lastName = "Rosa", favSnack = "Goldfish"},
-            new Snacks { ID = 4, firstName = "Deshyah", lastName = "Anderson", favSnack = "Oreos"}
+            new Snacks { ID = 1, firstName = "Claire", lastName = "Battelle", favSnack = "Ritz", favSnack2 = "Snickers"},
+            new Snacks { ID = 2, firstName = "Marley", lastName = "Chilenski", favSnack = "Goldfish", favSnack2 = "M&M's"},
+            new Snacks { ID = 3, firstName = "Kyle", lastName = "Rosa", favSnack = "Goldfish", favSnack2 = "Reese's Pieces"},
+            new Snacks { ID = 4, firstName = "Deshyah", lastName = "Anderson", favSnack = "Oreos", favSnack2 = "Twix"}
             );
 
         modelBuilder.Entity<FavoriteMovie>().HasData(

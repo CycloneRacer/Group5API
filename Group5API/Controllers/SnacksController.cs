@@ -14,9 +14,21 @@ public class SnacksController : ControllerBase
 
     // GET: api/Snacks
     [HttpGet]
-    public async Task<ActionResult<IEnumerable<Snacks>>> GetSnacks()
+    public async Task<ActionResult<IEnumerable<Snacks>>> GetSnacks(int? id)
     {
-        return await _context.Snacks.ToListAsync();
+        if (id == null || id == 0)
+        {
+            return await _context.Snacks.Take(5).ToListAsync();
+        }
+
+        var snack = await _context.Snacks.FindAsync(id);
+
+        if (snack == null)
+        {
+            return NotFound();
+        }
+
+        return Ok(snack);
     }
 
     // GET: api/Snacks/5
